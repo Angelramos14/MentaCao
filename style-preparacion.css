@@ -1,0 +1,169 @@
+:root {
+    --mint: #a8e6cf;
+    --dark-chocolate: #3e2723;
+    --white: #ffffff;
+}
+body {
+    background-color: #f9f9f9;
+    color: var(--dark-chocolate);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+header {
+    background: var(--dark-chocolate);
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav { display: flex; justify-content: space-between; align-items: center; }
+.logo { color: var(--white); font-weight: bold; font-size: 1.5rem; }
+.logo span { color: var(--mint); }
+nav ul { display: flex; list-style: none; }
+nav ul li a { color: var(--white); text-decoration: none; margin-left: 20px; font-size: 0.9rem; }
+nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover { color: var(--mint); }
+
+
+        .elaboracion-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--dark-choco);
+            border-bottom: 2px solid var(--accent);
+            display: inline-block;
+            width: 100%;
+            padding-bottom: 10px;
+        }
+
+        /* Estilo de las tarjetas */
+        .paso-card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            display: flex; /* Alinea imagen y texto a los lados */
+            margin-bottom: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            border: 1px solid #eee;
+        }
+
+        .paso-imagen {
+            flex: 1;
+            min-height: 200px;
+            background-color: #e0e0e0; /* Color gris mientras pones la foto */
+            background-size: cover;
+            background-position: center;
+        }
+
+        .paso-contenido {
+            flex: 1.5;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .numero-paso {
+            color: var(--accent);
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+
+        .paso-contenido h3 {
+            margin: 0 0 10px 0;
+            color: var(--dark-choco);
+        }
+
+        /* Contenedor del botón tipo tarjeta */
+.canva-card {
+    width: 300px;               /* ancho de la tarjeta */
+    height: 180px;              /* alto de la tarjeta */
+    background-image: url('miniatura.png'); /* miniatura de tu Canva */
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin: 20px auto;          /* centrado */
+}
+
+.canva-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.4);
+}
+
+/* Contenedor del botón tipo tarjeta */
+.canva-card {
+    width: 300px;
+    height: 180px;
+    background-image: url('miniatura.png'); /* miniatura de tu Canva */
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin: 20px auto;
+}
+
+/* Hover de la tarjeta */
+.canva-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.4);
+}
+
+/* Capa semi-transparente para el texto */
+.card-overlay {
+    width: 100%;
+    height: 100%;
+    background-color:#3e2723;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Texto del enlace */
+.card-overlay a {
+    color:#a8e6cf;              /* color del texto */
+    font-weight: bold;
+    font-size: 18px;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    text-decoration: none;    /* quita la línea azul */
+    display: inline-block;    /* necesario para que no subraye */
+}
+
+/* Opcional: cambia color al pasar el mouse */
+.card-overlay a:hover {
+    color: #a8e6cf;           /* tono aqua más brillante */
+}
+        footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--dark-chocolate);
+    color: var(--white);
+}
+
+        /* Responsive: para celulares se pone una cosa arriba de la otra */
+        @media (max-width: 600px) {
+            .paso-card {
+                flex-direction: column;
+            }
+            .paso-imagen {
+                height: 200px;
+            }
+        }
